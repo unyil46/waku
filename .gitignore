@@ -1,0 +1,55 @@
+# CodeIgniter 4
+/vendor/
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+
+# Environment
+.env
+.env.production
+.env.staging
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Composer
+composer.phar
+composer.lock
+
+# Testing
+/phpunit.xml
+/coverage/
+/.phpunit.result.cache
+
+# Backup files
+*.sql
+*.sql.gz
+*.sql.zip
+*.backup
+
+# Node modules (if using frontend build tools)
+node_modules/
+package-lock.json
+
+# Build artifacts
+/build/
+/dist/
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
